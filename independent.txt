@@ -1,0 +1,9 @@
+forward comparison 16 all parameters overlap with at least 100 accurate bits
+forward comparison 31 all parameters overlap with at least 100 accurate bits
+forward comparison 64 all parameters overlap with at least 100 accurate bits
+forward comparison 129 all parameters overlap with at least 100 accurate bits
+forward comparison 257 all parameters overlap with at least 100 accurate bits
+forward comparison 513 all parameters overlap with at least 100 accurate bits
+forward comparison 1024 all parameters overlap with at least 100 accurate bits
+forward comparison 1025 all parameters overlap with at least 100 accurate bits
+15 exact moment comparisons

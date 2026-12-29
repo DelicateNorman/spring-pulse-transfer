@@ -1,0 +1,12 @@
+6 negative controls rejected
+3 displayed ranges ('0.922808', '1.077191') ('0.989295', '0.989295')
+16 displayed ranges ('0.973101', '1.051782') ('0.947788', '1.052213')
+64 displayed ranges ('0.971138', '1.036556') ('0.963445', '1.026866')
+129 displayed ranges ('0.975839', '1.029881') ('0.970120', '1.019499')
+257 displayed ranges ('0.979249', '1.031785') ('0.968214', '1.013708')
+513 displayed ranges ('0.981807', '1.034875') ('0.965124', '1.005850')
+1024 displayed ranges ('0.982016', '1.035058') ('0.964942', '1.006912')
+1025 displayed ranges ('0.982718', '1.033219') ('0.966780', '1.007233')
+strict 8 percent tolerance for n=2,...,257
+strict 4 percent tolerance for n=513,1024,1025
+transfer time 8*pi*n
